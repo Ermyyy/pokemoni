@@ -1,0 +1,141 @@
+.app {
+  text-align: center;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #ffcb05;
+  text-shadow: 2px 2px 0 #3b4cca;
+}
+
+.pokemon-card {
+  width: 194;
+  height: 232;
+  top: 610px;
+  left: 383px;
+  angle: 0 deg;
+  opacity: 1;
+  border-radius: 16px;
+  border-width: 1px;
+  border: 1px solid #1AADAD;
+}
+
+.pokemon-card p {
+  font-size: 12px;
+  font-weight: 400;
+
+}
+.pokemon-card img {
+  width: 130;
+  height: 116;
+  top: 620px;
+  left: 891px;
+  angle: 0 deg;
+  opacity: 1;
+}
+.pokemon-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.pokemon-card {
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  width: 180px;
+  background: white;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.pokemon-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+.filters-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 20px;
+}
+
+.control-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.control-group span {
+  color: #1F376F;
+  margin-bottom: 5px;
+  font-family: 'Poetsen One', sans-serif;
+}
+
+.control-group input {
+  padding: 4px 16px;
+  border: 1px solid #1F376F;
+  font-family: 'Poetsen One', sans-serif;
+  color: #1F376F;
+  border-radius: 8px;
+}
+
+.control-group button {
+  color: #1F376F;
+  padding: 4px 16px;
+  margin: 3px;
+  background-color: none;
+  border: 1px solid #1F376F;
+  border-radius: 8px;
+  font-family: 'Poetsen One', sans-serif;
+}
+.btns {
+  display: flex;
+  gap: 5px;
+}
+
+.pokemon-card {
+  border: 3px solid;
+  border-radius: 12px;
+  padding: 15px;
+  width: 180px;
+  background: white;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+
+.pokemon-card:hover {
+  transform: scale(1.05);
+}
+
+.pokemon-img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid #1F376F;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-family: 'Poetsen One', sans-serif;
+  color: #1F376F;
+}
+
+.pagination button.active {
+  background: #1F376F;
+  color: white;
+}
